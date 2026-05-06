@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA vs Creadores</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Inter',sans-serif;
+  height:100vh;
+  overflow:hidden;
+  background:#f5f5f7; /* gris Apple */
+  color:#1d1d1f;
+}
+
+.container{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+h1{
+  font-size:3rem;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  opacity:0.6;
+  margin-bottom:40px;
+}
+
+/* formas flotantes tipo Apple */
+.shape{
+  position:absolute;
+  border-radius:50%;
+  opacity:0.8;
+  animation: float 10s infinite ease-in-out alternate;
+}
+
+.shape1{width:20px;height:20px;background:#ff9f0a;top:20%;left:15%}
+.shape2{width:30px;height:30px;background:#ff375f;top:70%;left:20%}
+.shape3{width:15px;height:15px;background:#0a84ff;top:30%;right:15%}
+.shape4{width:25px;height:25px;background:#30d158;bottom:20%;right:20%}
+.shape5{width:18px;height:18px;background:#bf5af2;top:60%;right:30%}
+
+@keyframes float{
+  from{transform:translateY(0)}
+  to{transform:translateY(-30px)}
+}
+
+/* glass cards */
+.cards{
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  width:220px;
+  padding:20px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.6);
+  backdrop-filter: blur(20px);
+  border:1px solid rgba(0,0,0,0.1);
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+h2{
+  font-size:1.2rem;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:0.9rem;
+  opacity:0.7;
+}
+
+.tag{
+  margin-top:10px;
+  font-size:0.75rem;
+  opacity:0.5;
+}
+
+.blue{color:#007aff}
+.red{color:#ff3b30}
+.green{color:#34c759}
+.purple{color:#af52de}
+.orange{color:#ff9500}
+
+@media(max-width:900px){
+  .cards{flex-direction:column}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>IA y Creación</h1>
+  <p class="subtitle">La tecnología avanza. El trabajo creativo desaparece.</p>
+
+  <div class="cards">
+
+    <div class="card">
+      <h2 class="blue">Música</h2>
+      <p>IA genera canciones, voces y mezclas en segundos, reduciendo el rol de músicos y productores.</p>
+      <div class="tag">automatización</div>
+    </div>
+
+    <div class="card">
+      <h2 class="purple">Cine</h2>
+      <p>Guiones, actores digitales y edición automática reemplazan procesos humanos.</p>
+      <div class="tag">desplazamiento</div>
+    </div>
+
+    <div class="card">
+      <h2 class="green">Diseño</h2>
+      <p>Imágenes y branding instantáneo hacen que el trabajo gráfico pierda valor.</p>
+      <div class="tag">inmediatez</div>
+    </div>
+
+    <div class="card">
+      <h2 class="orange">Animación</h2>
+      <p>La IA reduce la necesidad de animadores y procesos artesanales.</p>
+      <div class="tag">automatización visual</div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- shapes -->
+<div class="shape shape1"></div>
+<div class="shape shape2"></div>
+<div class="shape shape3"></div>
+<div class="shape shape4"></div>
+<div class="shape shape5"></div>
+
+</body>
+</html>
